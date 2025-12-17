@@ -2,10 +2,10 @@
 EHB 420E - Artificial Neural Networks
 Project: DNN based Intrusion Detection System
 CRN:22233
-Students Name           Number
-İlayda Nur Çokçalışkan  040190054
-Serdar Yaşar            040190077
-Lina Yılmaz             040210929
+Students Name           
+İlayda Nur Çokçalışkan  
+Serdar Yaşar            
+Lina Yılmaz             
 """
 
 import numpy as np
@@ -289,4 +289,5 @@ text.config(font=font1)
 main.config(bg='#E8DFCA')
 
 # Starting the Tkinter main loop
+
 main.mainloop()
